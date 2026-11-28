@@ -1,0 +1,432 @@
+{
+ "about": "비주얼 노벨 대사·리소스 편집기가 한글 이름과 대사 블럭 배치를 기억하는 파일이에요. 게임은 이 파일을 읽지 않아요.",
+ "version": 1,
+ "names": {
+  "chars": {
+   "Narrator": {
+    "name": "내레이터",
+    "player": false
+   },
+   "Protagonist": {
+    "name": "주인공",
+    "player": true
+   },
+   "Jiho": {
+    "name": "지호",
+    "player": false
+   },
+   "Chang-Ho": {
+    "name": "강창호",
+    "player": false
+   },
+   "ChyakanIsbel": {
+    "name": "ChyakanIsbel",
+    "player": false
+   },
+   "GeraldAnderson": {
+    "name": "GeraldAnderson",
+    "player": false
+   }
+  },
+  "bgs": {
+   "alley_rain": "alley_rain",
+   "clubroom": "동아리실",
+   "meeting": "회의실",
+   "pharmacy_dark": "pharmacy_dark",
+   "shelter_dawn_empty": "shelter_dawn_empty",
+   "shelter_rain": "shelter_rain",
+   "shelter_sunset": "shelter_sunset"
+  },
+  "bgm": {
+   "bgm_ending_bad": "배드 엔딩",
+   "bgm_ending_true": "트루 엔딩",
+   "bgm_main": "메인 테마",
+   "bgm_warm": "따뜻한",
+   "climax": "climax",
+   "ending_bad": "ending_bad",
+   "ending_happy": "ending_happy",
+   "ending_merrybad": "ending_merrybad",
+   "quiet_rain": "quiet_rain",
+   "tension": "tension"
+  },
+  "sfx": {
+   "crash_wood": "crash_wood",
+   "door_lock": "door_lock",
+   "flesh_tear": "flesh_tear",
+   "footsteps_run": "footsteps_run",
+   "glass_step": "glass_step",
+   "heartbeat": "heartbeat",
+   "loud_clang": "loud_clang",
+   "metal_creak": "metal_creak",
+   "pipe_hit": "pipe_hit",
+   "rain_loop": "rain_loop",
+   "sfx_bell": "종소리",
+   "sfx_door": "문 열림",
+   "shutter_close": "shutter_close",
+   "zombie_roar": "zombie_roar"
+  },
+  "mainBgm": "bgm_main",
+  "endings": {
+   "BAD": "[Bad Ending] 외로워...",
+   "TRUE": "[True Ending] 강창호와 결혼",
+   "HAPPY": "HAPPY",
+   "MERRYBAD_A": "MERRYBAD_A",
+   "MERRYBAD_B": "MERRYBAD_B"
+  }
+ },
+ "dialog": {
+  "csvHash": "252b4788",
+  "title": "이세계 착각 교실",
+  "startId": "rc69suwi",
+  "edges": [
+   {
+    "id": "otx15wmd",
+    "from": "rc69suwi",
+    "to": "6kc7hr56"
+   },
+   {
+    "id": "pydkjde9",
+    "from": "6kc7hr56",
+    "to": "ilv78r0a"
+   },
+   {
+    "id": "5cpr4v4t",
+    "from": "77dy8k54",
+    "to": "t4sp4ntn"
+   },
+   {
+    "id": "42ji1i7t",
+    "from": "t4sp4ntn",
+    "to": "2dzpyk5h"
+   },
+   {
+    "id": "9y66ppla",
+    "from": "2dzpyk5h",
+    "to": "mab42fre"
+   },
+   {
+    "id": "cy6kpt1v",
+    "from": "2dzpyk5h",
+    "to": "qm94ahin"
+   },
+   {
+    "id": "1k2bx8gv",
+    "from": "mab42fre",
+    "to": "ldzj4trq"
+   },
+   {
+    "id": "75l7kzvy",
+    "from": "qm94ahin",
+    "to": "jxbw9gmx"
+   },
+   {
+    "id": "2k6to9qw",
+    "from": "ldzj4trq",
+    "to": "qnvnxo7d"
+   },
+   {
+    "id": "q28yadhv",
+    "from": "qnvnxo7d",
+    "to": "jeud0ek5"
+   },
+   {
+    "id": "qr91xmu5",
+    "from": "jxbw9gmx",
+    "to": "nv5vu3z0"
+   },
+   {
+    "id": "eh9484kd",
+    "from": "nv5vu3z0",
+    "to": "po9pzez7"
+   },
+   {
+    "id": "qfk6azp1",
+    "from": "ilv78r0a",
+    "to": "77dy8k54"
+   }
+  ],
+  "blocks": [
+   {
+    "type": "line",
+    "x": 0,
+    "y": 0,
+    "expr": "기본",
+    "text": "여긴...",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "bg_clubroom",
+    "bgm": "bgm_main",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "1. Club Room",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "rc69suwi",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "line",
+    "x": 0,
+    "y": 176,
+    "expr": "기본",
+    "text": "낯선 천장이다.",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "6kc7hr56",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "line",
+    "x": 2,
+    "y": 352,
+    "expr": "기본",
+    "text": "문이 열리는 소리와 함께 이불 위로 육중한 무언가가 덮쳐온다.",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "ilv78r0a",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "cond",
+    "x": -8,
+    "y": 541,
+    "expr": "기본",
+    "text": "레밍! 어서 일어나!",
+    "flagName": "",
+    "flagSource": "wedc1r6v",
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "sfx_bell",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "77dy8k54",
+    "charEn": "Chang-Ho"
+   },
+   {
+    "type": "line",
+    "x": 0,
+    "y": 704,
+    "expr": "기본",
+    "text": "껙!",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "t4sp4ntn",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "line",
+    "x": 0,
+    "y": 880,
+    "expr": "기본",
+    "text": "(압사할뻔 했다. 뭐지, 이 돼지는?)",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "2dzpyk5h",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "choice",
+    "x": -200,
+    "y": 1056,
+    "expr": "기본",
+    "text": "무겁잖아! 이 돼지야!",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "mab42fre",
+    "charEn": ""
+   },
+   {
+    "type": "choice",
+    "x": 200,
+    "y": 1056,
+    "expr": "기본",
+    "text": "교복이 정말 잘 어울린다.",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "qm94ahin",
+    "charEn": ""
+   },
+   {
+    "type": "line",
+    "x": -200,
+    "y": 1232,
+    "expr": "기본",
+    "text": "……",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "ldzj4trq",
+    "charEn": "Chang-Ho"
+   },
+   {
+    "type": "line",
+    "x": -200,
+    "y": 1408,
+    "expr": "슬픔",
+    "text": "분노의 철퇴가 꽂힌다...",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "sfx_bell",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "qnvnxo7d",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "end",
+    "x": -200,
+    "y": 1600,
+    "expr": "기본",
+    "text": "[Bad Ending] 외로워...",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "ENDING_BAD",
+    "bg": "",
+    "bgm": "bgm_ending_bad",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "jeud0ek5",
+    "charEn": ""
+   },
+   {
+    "type": "line",
+    "x": 200,
+    "y": 1232,
+    "expr": "기본",
+    "text": "....흥. 보는 눈은 있군.",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "bgm_warm",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "jxbw9gmx",
+    "charEn": "Chang-Ho"
+   },
+   {
+    "type": "line",
+    "x": 200,
+    "y": 1408,
+    "expr": "기본",
+    "text": "그녀는 손재주가 좋아서 교복을 직접 만들었다. (사실은 맞는 사이즈가 없...)",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "",
+    "bg": "",
+    "bgm": "",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "nv5vu3z0",
+    "charEn": "Narrator"
+   },
+   {
+    "type": "end",
+    "x": 200,
+    "y": 1600,
+    "expr": "기본",
+    "text": "[True Ending] 강창호와 결혼",
+    "flagName": "",
+    "flagSource": null,
+    "endKey": "ENDING_TRUE",
+    "bg": "",
+    "bgm": "bgm_ending_true",
+    "sfx": "",
+    "sfxLoop": false,
+    "memo": "",
+    "scene": "",
+    "showFlag": "",
+    "showState": "켜짐",
+    "id": "po9pzez7",
+    "charEn": ""
+   }
+  ]
+ },
+ "savedAt": "2026-11-28T20:14:31.178Z"
+}
